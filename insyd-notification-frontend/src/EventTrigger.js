@@ -17,7 +17,7 @@ function EventTrigger({ userOptions }) {
     }
 
     try {
-      const response = await axios.post('http://localhost:4000/api/events/trigger', {
+      const response = await axios.post('https://notification-system-backend.onrender.com/api/events/trigger', {
         sourceUserId,
         targetUserId,
         type
