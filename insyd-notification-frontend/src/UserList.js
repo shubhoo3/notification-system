@@ -5,7 +5,7 @@ function UserList() {
   const [users, setUsers] = useState([]);
 
   useEffect(() => {
-    axios.get('http://localhost:4000/api/users')
+    axios.get('https://notification-system-backend.onrender.com/api/users')
       .then(res => setUsers(res.data))
       .catch(() => setUsers([]));
   }, []);
