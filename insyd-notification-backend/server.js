@@ -58,6 +58,7 @@ io.on('connection', (socket) => {
 });
 
 /* ------------------ INITIALIZE DEFAULT USERS ------------------ */
+/*------------ You can have 100 DAU/users i just take 30 users */
 async function initializeUsers() {
   const defaultUsers = [
     { userId: 'u1', username: 'Alice', email: 'alice@insyd.com' },
