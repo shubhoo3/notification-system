@@ -6,7 +6,7 @@ function MarkReadButton({ userId }) {
 
   const handleMarkRead = async () => {
     try {
-      const response = await axios.patch('http://localhost:4000/api/notifications/read-all', { userId });
+      const response = await axios.patch('https://notification-system-backend.onrender.com/api/notifications/read-all', { userId });
       setMessage(response.data.message || 'All notifications marked as read!');
     } catch (error) {
       setMessage('Error marking as read.');
