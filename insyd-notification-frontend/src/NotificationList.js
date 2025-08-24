@@ -8,7 +8,7 @@ function NotificationList({ userId }) {
 
   useEffect(() => {
     // Initialize WebSocket connection
-    const newSocket = io('http://localhost:4000');
+    const newSocket = io('https://notification-system-backend.onrender.com');
     setSocket(newSocket);
 
     // Join user room for real-time notifications
@@ -27,7 +27,7 @@ function NotificationList({ userId }) {
     // Fetch existing notifications when userId changes
     const fetchNotifications = () => {
       axios
-        .get(`http://localhost:4000/api/notifications/${userId}`)
+        .get(`https://notification-system-backend.onrender.com/api/notifications/${userId}`)
         .then(res => setNotifications(res.data))
         .catch(() => setNotifications([]));
     };
